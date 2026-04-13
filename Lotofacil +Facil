@@ -1,0 +1,6 @@
+/nome-do-projeto
+ ├── README.md
+ ├── src/
+ ├── docs/
+ ├── .gitignore
+ └── package.json (ou equivalente)
